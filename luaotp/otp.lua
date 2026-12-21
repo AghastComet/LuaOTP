@@ -25,7 +25,7 @@ SOFTWARE.
 -- please point these to proper location
 local basexx = require("basexx")
 local sha1 = require("sha1")
-local util = require("util")
+local util = require("luaotp.util")
 local bit32 = require("bit32")
 
 local otp = {

@@ -34,10 +34,10 @@ local DIGEST 		= "SHA1";
 
 
 
-local OTP  = require("otp")
-local TOTP = require("totp")
-local HOTP = require("hotp")
-local UTIL = require("util")
+local OTP  = require("luaotp.otp")
+local TOTP = require("luaotp.totp")
+local HOTP = require("luaotp.hotp")
+local UTIL = require("luaotp.util")
 
 
 -- Create OTPData struct, which decides the environment

@@ -1,4 +1,9 @@
 # LuaOTP
+This is a modification of LuaOTP meant to work better as a library when used in the Minecraft mod CC: Tweaked. This means moving files into a luaotp folder that can be placed on the in-game computer and fixing the imports to point to the new locations.
+
+Note: When using this TOTP implementation with a real-world TOTP app you should not use the totp.now function, this you should manually specify the time with luaotp.totp.at(totpdata, math.floor(os.epoch('utc')/1000)) because without an argument it returns the in-game time since the world start and it will return miliseconds and not seconds like the at function requires.
+
+The original README file follows:
 
 This module is part of a chain of OTP libraries all written in different languages. See https://github.com/OTPLibraries
 
